@@ -144,7 +144,7 @@ NCache provides a native .NET client SDK for integrating cache operations into y
 2. Configure the cache connection.
 3. Connect and perform basic operations such as adding, retrieving, and removing items.
 
-See the [Programmer's Guide](https://www.alachisoft.com/resources/docs/ncache/prog-guide/) and [NCache Samples](https://github.com/Alachisoft/NCache-Samples) for working code and instructions for supported .NET versions.
+See the [Developer's Guide](https://www.alachisoft.com/resources/docs/ncache/prog-guide/) and [NCache Samples](https://github.com/Alachisoft/NCache-Samples) for working code and instructions for supported .NET versions.
 
 For applications already using Redis client libraries on Windows, see the [Redis RESP Protocol Server for Windows](#redis-resp-protocol-server-for-windows) section above.
 
